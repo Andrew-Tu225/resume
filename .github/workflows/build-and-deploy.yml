@@ -32,7 +32,6 @@ jobs:
         run: |
           mkdir -p public
           cp resume.pdf public/Andrew_Tu_Resume.pdf
-          cp index.html public/index.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
