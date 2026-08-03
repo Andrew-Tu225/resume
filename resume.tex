@@ -1,0 +1,215 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Andrew Tu} \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\faPhone\ 416-821-7042 ~ \href{mailto:andrewt.tu@mail.utoronto.ca}{\raisebox{-0.2\height}\faEnvelope\  \underline{andrewt.tu@mail.utoronto.ca}} ~
+    \href{https://www.linkedin.com/in/andrew-tu-b7b64733b}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/andrew-tu-b7b64733b}}  ~
+    \href{https://github.com/Andrew-Tu225}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/Andrew-Tu225}}
+    \vspace{-8pt}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Toronto}{September 2025 - May 2029}
+      {Bachelor of Science in Math and Computer Science}{Toronto, ON}
+  \begin{itemize}[itemsep=-2pt, parsep=3pt, leftmargin=15pt]
+        \item \small \textbf{GPA:} 3.97
+        \item \small \textbf{Courses:} Software Design, Computer Organization, Discrete Math, Data Structure and Analysis, Calculus, Linear Algebra, Probability and Statistic
+      \end{itemize}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Undergraduate AI Researcher}{May 2026 - September 2026}
+      {Data Science Institute, University of Toronto}{Toronto, ON}
+      \resumeItemListStart
+        \resumeItem{Improved multi-turn math tutoring performance by \textbf{20\%} over GPT-5 by architecting a \textbf{LangChain} multi-agent backend with specialized subagents, shared session memory, and dynamic task routing.}
+        \resumeItem{Reduced \textbf{end-to-end tutoring response latency} \textbf{30\%} by parallelizing multi-agent execution with \textbf{asynchronous I/O} in \textbf{Python FastAPI} and optimizing agent workflows and model configurations.}
+        \resumeItem{Built an \textbf{automated evaluation pipeline} using an \textbf{LLM-as-a-judge} framework to benchmark multi-turn AI math tutoring, enabling scalable and reproducible performance evaluation.}
+        \resumeItem{Developed a \textbf{React-based interface} for middle school students, enabling intuitive interaction with AI tutoring workflows and real-time feedback.}
+      \resumeItemListEnd
+
+
+  \resumeSubHeadingListEnd
+\vspace{-16pt}
+
+%-----------PROJECTS-----------
+\section{Projects}
+\vspace{-5pt}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\href{https://github.com/Andrew-Tu225/Vesper}{\underline{\textbf{Vesper - LinkedIn Content Automator}}} $|$ \emph{Python, FastAPI, React, PostgreSQL}}{}
+\resumeItemListStart
+    \resumeItem{Automated LinkedIn content creation for small teams by building an \textbf{AI-powered workflow} that transformed Slack conversations into LinkedIn drafts, reducing manual post creation time by \textbf{75\%}.}
+    \resumeItem{Engineered a scalable \textbf{asynchronous backend pipeline} using \textbf{FastAPI}, \textbf{PostgreSQL}, \textbf{Celery}, and \textbf{Redis} to process \textbf{3,000+ Slack messages daily} through classification, enrichment, and AI content generation workflows.}
+    \resumeItem{Developed a full-stack \textbf{human-in-the-loop} approval system with a \textbf{React} dashboard for reviewing, editing, and publishing AI-generated LinkedIn content.}
+\resumeItemListEnd
+\vspace{-13pt}
+
+\resumeProjectHeading
+{\href{https://github.com/Andrew-Tu225/deep-transfer-learning-for-land-use-paper-implementation}{\underline{\textbf{Deep Transfer Learning for Satellite Land-Use Classification}}} $|$ \emph{Python, PyTorch, NumPy, Matplotlib}}{}
+\resumeItemListStart
+    \resumeItem{Implemented and reproduced a peer-reviewed \textbf{CNN transfer-learning} study on \textbf{27K} satellite images, achieving \textbf{94\% validation accuracy} across 10 land-cover classes.}
+    \resumeItem{Engineered a \textbf{PyTorch training pipeline} for fine-tuning ImageNet-pretrained \textbf{VGG16} and \textbf{Wide ResNet-50}, running \textbf{4} reproducible GPU experiments with optimized training strategies.}
+    \resumeItem{Analyzed a \textbf{4–9 percentage-point} accuracy gap against published benchmarks through error analysis and documented improvement recommendations in a technical report.}
+\resumeItemListEnd
+\vspace{-13pt}
+
+\resumeProjectHeading
+{\href{https://github.com/Andrew-Tu225/computer-use-agent}{\underline{\textbf{Computer-use Agent}}} $|$ \emph{Python, E2B Sandbox, OpenRouter API}}{}
+\resumeItemListStart
+    \resumeItem{Built a \textbf{multimodal desktop agent} that operates computer tasks end-to-end via a \textbf{3-model loop (vision → tool call → click grounding)} on a \textbf{sandboxed Linux VM}.}
+    \resumeItem{Improved GUI task success by grounding natural-language click targets to pixel coordinates with \textbf{Qwen2.5-VL-72B}, enabling reliable icon/button clicks across \textbf{5} tools with per-step screenshot logs.}
+\resumeItemListEnd
+\vspace{-13pt}
+
+\resumeProjectHeading
+{\href{https://github.com/Andrew-Tu225/ticket-booking-microservice}{\underline{\textbf{Ticket Booking System}}} $|$ \emph{Java, Spring Boot, Kafka}}{}
+\resumeItemListStart
+    \resumeItem{Designed and built a \textbf{distributed ticket booking system} with booking, order, and inventory microservices to improve scalability and system modularity.}
+    \resumeItem{Engineered an \textbf{event-driven architecture} using \textbf{Apache Kafka} to decouple booking requests from order processing and enable asynchronous processing under high concurrency.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+\vspace{-15pt}
+
+
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, Java, HTML/CSS, JavaScript, TypeScript, SQL} \\
+     \textbf{Developer Tools}{: Git, Docker, Postman, Claude Code, AWS} \\
+     \textbf{Libraries/Frameworks}{: React, Next.js, FastAPI, Flask, Numpy, Pandas, Matplotlib, PyTorch, Springboot} \\
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+
+%-----------Certifications-------------
+\section{Certifications}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+        \textbf{\href{https://drive.google.com/file/d/1yfyMcJ1WiOiDBfRUsXD_7H7Ee-sxCsr6/view?usp=sharing}{AWS Certified Cloud Practitioner Essential}} -- Amazon Web Services \hfill July 2026 \\
+        \textbf{\href{https://cdn-uploads.huggingface.co/production/uploads/noauth/BpfJnjiCps5TyGMJOO3vu.webp}{Fundamentals of AI Agents}} -- Hugging Face \hfill July 2026
+    }}
+\end{itemize}
+
+\end{document}
