@@ -110,9 +110,14 @@
 \begin{document}
 
 %----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
 \begin{center}
     {\Huge \scshape Andrew Tu} \\ \vspace{1pt}
-    \small \raisebox{-0.1\height}\faPhone\ 416-821-7042 ~ \href{mailto:andrewt.tu@mail.utoronto.ca}{\raisebox{-0.2\height}\faEnvelope\  \underline{andrewt.tu@mail.utoronto.ca}} ~
+    \small \raisebox{-0.1\height}\faPhone\ 416-821-7042 ~ \href{mailto:andrewt.tu@mail.utoronto.ca}{\raisebox{-0.2\height}\faEnvelope\  \underline{andrewt.tu@mail.utoronto.ca}} ~ 
     \href{https://www.linkedin.com/in/andrew-tu-b7b64733b}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/andrew-tu-b7b64733b}}  ~
     \href{https://github.com/Andrew-Tu225}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/Andrew-Tu225}}
     \vspace{-8pt}
@@ -140,16 +145,17 @@
       {Undergraduate AI Researcher}{May 2026 - September 2026}
       {Data Science Institute, University of Toronto}{Toronto, ON}
       \resumeItemListStart
-        \resumeItem{Improved multi-turn math tutoring performance by \textbf{20\%} over GPT-5 by architecting a \textbf{LangChain} multi-agent backend with specialized subagents, shared session memory, and dynamic task routing.}
+        \resumeItem{Improved multi-turn math tutoring quality \textbf{20\%} over GPT-5, validated across 4 \textbf{LLM-as-a-judge} metrics, by architecting a \textbf{LangChain} multi-agent backend with shared session memory and dynamic task routing.}
         \resumeItem{Reduced \textbf{end-to-end tutoring response latency} \textbf{30\%} by parallelizing multi-agent execution with \textbf{asynchronous I/O} in \textbf{Python FastAPI} and optimizing agent workflows and model configurations.}
-        \resumeItem{Built an \textbf{automated evaluation pipeline} using an \textbf{LLM-as-a-judge} framework to benchmark multi-turn AI math tutoring, enabling scalable and reproducible performance evaluation.}
-        \resumeItem{Developed a \textbf{React-based interface} for middle school students, enabling intuitive interaction with AI tutoring workflows and real-time feedback.}
+        \resumeItem{Built an automated \textbf{LLM-as-a-judge evaluation pipeline} with custom rubrics to benchmark multi-turn AI math tutoring, enabling fast and consistent quality comparison across model and prompt iterations.}
+        \resumeItem{Developed a \textbf{React-based interface} with real time interactive whiteboard and streamed AI responses, enabling real time collaboration between students and AI math tutor.}
       \resumeItemListEnd
 
-
+    
   \resumeSubHeadingListEnd
 \vspace{-16pt}
 
+%-----------PROJECTS-----------
 %-----------PROJECTS-----------
 \section{Projects}
 \vspace{-5pt}
@@ -158,7 +164,7 @@
 \resumeProjectHeading
 {\href{https://github.com/Andrew-Tu225/Vesper}{\underline{\textbf{Vesper - LinkedIn Content Automator}}} $|$ \emph{Python, FastAPI, React, PostgreSQL}}{}
 \resumeItemListStart
-    \resumeItem{Automated LinkedIn content creation for small teams by building an \textbf{AI-powered workflow} that transformed Slack conversations into LinkedIn drafts, reducing manual post creation time by \textbf{75\%}.}
+    \resumeItem{Automated LinkedIn content creation for small teams by building an \textbf{cron-scheduled workflow} that continuously transforms content signals from Slack conversations into LinkedIn drafts, reducing manual post creation time by \textbf{75\%}.}
     \resumeItem{Engineered a scalable \textbf{asynchronous backend pipeline} using \textbf{FastAPI}, \textbf{PostgreSQL}, \textbf{Celery}, and \textbf{Redis} to process \textbf{3,000+ Slack messages daily} through classification, enrichment, and AI content generation workflows.}
     \resumeItem{Developed a full-stack \textbf{human-in-the-loop} approval system with a \textbf{React} dashboard for reviewing, editing, and publishing AI-generated LinkedIn content.}
 \resumeItemListEnd
@@ -169,14 +175,14 @@
 \resumeItemListStart
     \resumeItem{Implemented and reproduced a peer-reviewed \textbf{CNN transfer-learning} study on \textbf{27K} satellite images, achieving \textbf{94\% validation accuracy} across 10 land-cover classes.}
     \resumeItem{Engineered a \textbf{PyTorch training pipeline} for fine-tuning ImageNet-pretrained \textbf{VGG16} and \textbf{Wide ResNet-50}, running \textbf{4} reproducible GPU experiments with optimized training strategies.}
-    \resumeItem{Analyzed a \textbf{4–9 percentage-point} accuracy gap against published benchmarks through error analysis and documented improvement recommendations in a technical report.}
+    \resumeItem{Analyzed a \textbf{4 percentage-point} accuracy gap against published benchmarks through error analysis and documented improvement recommendations in a technical report.}
 \resumeItemListEnd
 \vspace{-13pt}
 
 \resumeProjectHeading
 {\href{https://github.com/Andrew-Tu225/computer-use-agent}{\underline{\textbf{Computer-use Agent}}} $|$ \emph{Python, E2B Sandbox, OpenRouter API}}{}
 \resumeItemListStart
-    \resumeItem{Built a \textbf{multimodal desktop agent} that operates computer tasks end-to-end via a \textbf{3-model loop (vision → tool call → click grounding)} on a \textbf{sandboxed Linux VM}.}
+    \resumeItem{Built a \textbf{multimodal desktop agent} that autonomously completes end-to-end computer use tasks via a \textbf{3-model loop (vision → tool call → click grounding)} on a \textbf{sandboxed Linux VM}.}
     \resumeItem{Improved GUI task success by grounding natural-language click targets to pixel coordinates with \textbf{Qwen2.5-VL-72B}, enabling reliable icon/button clicks across \textbf{5} tools with per-step screenshot logs.}
 \resumeItemListEnd
 \vspace{-13pt}
@@ -192,13 +198,14 @@
 \vspace{-15pt}
 
 
+%
 %-----------PROGRAMMING SKILLS-----------
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
      \textbf{Languages}{: Python, Java, HTML/CSS, JavaScript, TypeScript, SQL} \\
      \textbf{Developer Tools}{: Git, Docker, Postman, Claude Code, AWS} \\
-     \textbf{Libraries/Frameworks}{: React, Next.js, FastAPI, Flask, Numpy, Pandas, Matplotlib, PyTorch, Springboot} \\
+     \textbf{Libraries/Frameworks}{: React, Next.js, FastAPI, Flask, Numpy, Pandas, Matplotlib, Scikit-Learn, PyTorch, Springboot} \\
     }}
  \end{itemize}
  \vspace{-16pt}
