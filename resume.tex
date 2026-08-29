@@ -173,9 +173,10 @@
 \resumeProjectHeading
 {\href{https://github.com/Andrew-Tu225/deep-transfer-learning-for-land-use-paper-implementation}{\underline{\textbf{Deep Transfer Learning for Satellite Land-Use Classification}}} $|$ \emph{Python, PyTorch, NumPy, Matplotlib}}{}
 \resumeItemListStart
-    \resumeItem{Implemented and reproduced a peer-reviewed \textbf{CNN transfer-learning} study on \textbf{27K} satellite images, achieving \textbf{94\% validation accuracy} across 10 land-cover classes.}
-    \resumeItem{Engineered a \textbf{PyTorch training pipeline} for fine-tuning ImageNet-pretrained \textbf{VGG16} and \textbf{Wide ResNet-50}, running \textbf{4} reproducible GPU experiments with optimized training strategies.}
-    \resumeItem{Analyzed a \textbf{4 percentage-point} accuracy gap against published benchmarks through error analysis and documented improvement recommendations in a technical report.}
+    \resumeItem{Reimplemented a peer-reviewed \textbf{CNN transfer-learning} study on \textbf{27K} satellite images, achieving \textbf{94\% validation accuracy} across 10 land-cover classes.}
+    \resumeItem{Built a \textbf{PyTorch} pipeline to fine-tune ImageNet-pretrained \textbf{VGG16} and \textbf{Wide ResNet-50} across \textbf{4} reproducible GPU runs with gradient clipping, early stopping, and learning-rate scheduling.}
+    \resumeItem{Traced a \textbf{4--9 percentage-point} accuracy gap to a duplicated \textbf{log-softmax} in the loss and rotation augmentation leaving black corners on \textbf{7\%} of images.}
+
 \resumeItemListEnd
 \vspace{-13pt}
 
