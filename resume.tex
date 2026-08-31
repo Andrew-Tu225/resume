@@ -13,6 +13,7 @@
 \usepackage{tabularx}
 \usepackage{fontawesome5}
 \usepackage{multicol}
+\usepackage{graphicx}
 \setlength{\multicolsep}{-3.0pt}
 \setlength{\columnsep}{-1pt}
 \input{glyphtounicode}
@@ -116,10 +117,15 @@
 % \end{tabular*}
 
 \begin{center}
-    {\Huge \scshape Andrew Tu} \\ \vspace{1pt}
-    \small \raisebox{-0.1\height}\faPhone\ 416-821-7042 ~ \href{mailto:andrewt.tu@mail.utoronto.ca}{\raisebox{-0.2\height}\faEnvelope\  \underline{andrewt.tu@mail.utoronto.ca}} ~ 
-    \href{https://www.linkedin.com/in/andrew-tu-b7b64733b}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/andrew-tu-b7b64733b}}  ~
-    \href{https://github.com/Andrew-Tu225}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/Andrew-Tu225}}
+    {\Huge \scshape Andrew Tu} \\ \vspace{2pt}
+    \resizebox{\textwidth}{!}{%
+    \small
+    Toronto, ON ~
+    \raisebox{-0.1\height}\faPhone\ 416-821-7042 ~
+    \href{mailto:andrewt.tu@mail.utoronto.ca}{\raisebox{-0.2\height}\faEnvelope\ \underline{andrewt.tu@mail.utoronto.ca}} ~
+    \href{https://www.linkedin.com/in/andrew-tu-b7b64733b}{\raisebox{-0.2\height}\faLinkedin\ \underline{linkedin.com/in/andrew-tu-b7b64733b}} ~
+    \href{https://github.com/Andrew-Tu225}{\raisebox{-0.2\height}\faGithub\ \underline{github.com/Andrew-Tu225}}%
+    }
     \vspace{-8pt}
 \end{center}
 
@@ -129,10 +135,10 @@
   \resumeSubHeadingListStart
     \resumeSubheading
       {University of Toronto}{September 2025 - May 2029}
-      {Bachelor of Science in Math and Computer Science}{Toronto, ON}
+      {Bachelor of Science in Mathematics and Computer Science}{Toronto, ON}
   \begin{itemize}[itemsep=-2pt, parsep=3pt, leftmargin=15pt]
-        \item \small \textbf{GPA:} 3.97
-        \item \small \textbf{Courses:} Software Design, Computer Organization, Discrete Math, Data Structure and Analysis, Calculus, Linear Algebra, Probability and Statistic
+        \item \small \textbf{GPA:} 3.97/4.0
+        \item \small \textbf{Relevant Coursework:} Software Design, Computer Organization, Discrete Math, Data Structure and Algorithms, Calculus, Linear Algebra, Probability and Statistics
       \end{itemize}
   \resumeSubHeadingListEnd
 
@@ -142,13 +148,13 @@
   \resumeSubHeadingListStart
 
     \resumeSubheading
-      {Undergraduate AI Researcher}{May 2026 - September 2026}
+      {Undergraduate AI Researcher}{May 2026 - Present}
       {Data Science Institute, University of Toronto}{Toronto, ON}
       \resumeItemListStart
-        \resumeItem{Improved multi-turn math tutoring quality \textbf{20\%} over GPT-5, validated across 4 \textbf{LLM-as-a-judge} metrics, by architecting a \textbf{LangChain} multi-agent backend with shared session memory and dynamic task routing.}
+        \resumeItem{Improved multi-turn math tutoring scores by \textbf{20\%} over GPT-5, validated across 4 \textbf{LLM-as-a-judge} metrics, by architecting a \textbf{LangChain} multi-agent backend with shared session memory and dynamic task routing.}
         \resumeItem{Reduced \textbf{end-to-end tutoring response latency} \textbf{30\%} by parallelizing multi-agent execution with \textbf{asynchronous I/O} in \textbf{Python FastAPI} and optimizing agent workflows and model configurations.}
         \resumeItem{Built an automated \textbf{LLM-as-a-judge evaluation pipeline} with custom rubrics to benchmark multi-turn AI math tutoring, enabling fast and consistent quality comparison across model and prompt iterations.}
-        \resumeItem{Developed a \textbf{React-based interface} with real time interactive whiteboard and streamed AI responses, enabling real time collaboration between students and AI math tutor.}
+        \resumeItem{Developed a \textbf{React-based interface} with interactive whiteboard and streamed AI responses, enabling real time collaboration between students and AI math tutor.}
       \resumeItemListEnd
 
     
@@ -171,6 +177,14 @@
 \vspace{-13pt}
 
 \resumeProjectHeading
+{\href{https://github.com/Andrew-Tu225/ticket-booking-microservice}{\underline{\textbf{Distributed Ticket Booking System}}} $|$ \emph{Java, Spring Boot, Kafka}}{}
+\resumeItemListStart
+    \resumeItem{Built a distributed ticket-booking backend with \textbf{Spring Boot} microservices for booking, orders, and inventory, enabling independent service scaling and deployment.}
+    \resumeItem{Implemented an event-driven architecture with \textbf{Apache Kafka}, achieving \textbf{800 requests/s} and \textbf{200 ms p95 latency} under \textbf{500 concurrent users} in load testing.}
+\resumeItemListEnd
+\vspace{-13pt}
+
+\resumeProjectHeading
 {\href{https://github.com/Andrew-Tu225/deep-transfer-learning-for-land-use-paper-implementation}{\underline{\textbf{Deep Transfer Learning for Satellite Land-Use Classification}}} $|$ \emph{Python, PyTorch, NumPy, Matplotlib}}{}
 \resumeItemListStart
     \resumeItem{Reimplemented a peer-reviewed \textbf{CNN transfer-learning} study on \textbf{27K} satellite images, achieving \textbf{94\% validation accuracy} across 10 land-cover classes.}
@@ -178,21 +192,14 @@
     \resumeItem{Traced a \textbf{4--9 percentage-point} accuracy gap to a duplicated \textbf{log-softmax} in the loss and rotation augmentation leaving black corners on \textbf{7\%} of images.}
 
 \resumeItemListEnd
+
 \vspace{-13pt}
 
 \resumeProjectHeading
 {\href{https://github.com/Andrew-Tu225/computer-use-agent}{\underline{\textbf{Computer-use Agent}}} $|$ \emph{Python, E2B Sandbox, OpenRouter API}}{}
 \resumeItemListStart
-    \resumeItem{Built a \textbf{multimodal desktop agent} that autonomously completes end-to-end computer use tasks via a \textbf{3-model loop (vision → tool call → click grounding)} on a \textbf{sandboxed Linux VM}.}
-    \resumeItem{Improved GUI task success by grounding natural-language click targets to pixel coordinates with \textbf{Qwen2.5-VL-72B}, enabling reliable icon/button clicks across \textbf{5} tools with per-step screenshot logs.}
-\resumeItemListEnd
-\vspace{-13pt}
-
-\resumeProjectHeading
-{\href{https://github.com/Andrew-Tu225/ticket-booking-microservice}{\underline{\textbf{Ticket Booking System}}} $|$ \emph{Java, Spring Boot, Kafka}}{}
-\resumeItemListStart
-    \resumeItem{Designed and built a \textbf{distributed ticket booking system} with booking, order, and inventory microservices to improve scalability and system modularity.}
-    \resumeItem{Engineered an \textbf{event-driven architecture} using \textbf{Apache Kafka} to decouple booking requests from order processing and enable asynchronous processing under high concurrency.}
+    \resumeItem{Built a multimodal computer-use agent using a \textbf{3-model vision--action--grounding loop} to autonomously execute end-to-end GUI tasks in a sandboxed Linux VM.}
+    \resumeItem{Grounded natural-language click targets to pixel coordinates with \textbf{Qwen2.5-VL-72B}, enabling reliable icon/button interaction across \textbf{5} tools with per-step screenshot logs.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -204,9 +211,9 @@
 \section{Technical Skills}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Languages}{: Python, Java, HTML/CSS, JavaScript, TypeScript, SQL} \\
+     \textbf{Languages}{: Python, Java, TypeScript, JavaScript, SQL, HTML/CSS} \\
      \textbf{Developer Tools}{: Git, Docker, Postman, Claude Code, AWS} \\
-     \textbf{Libraries/Frameworks}{: React, Next.js, FastAPI, Flask, Numpy, Pandas, Matplotlib, Scikit-Learn, PyTorch, Springboot} \\
+     \textbf{Libraries/Frameworks}{: React.js, Next.js, FastAPI, Numpy, Pandas, Matplotlib, Scikit-Learn, PyTorch, Spring Boot} \\
     }}
  \end{itemize}
  \vspace{-16pt}
@@ -215,7 +222,7 @@
 \section{Certifications}
 \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-        \textbf{\href{https://drive.google.com/file/d/1yfyMcJ1WiOiDBfRUsXD_7H7Ee-sxCsr6/view?usp=sharing}{AWS Certified Cloud Practitioner Essential}} -- Amazon Web Services \hfill July 2026 \\
+        \textbf{\href{https://drive.google.com/file/d/1yfyMcJ1WiOiDBfRUsXD_7H7Ee-sxCsr6/view?usp=sharing}{AWS Certified Cloud Practitioner Essentials(course)}} -- Amazon Web Services \hfill July 2026 \\
         \textbf{\href{https://cdn-uploads.huggingface.co/production/uploads/noauth/BpfJnjiCps5TyGMJOO3vu.webp}{Fundamentals of AI Agents}} -- Hugging Face \hfill July 2026
     }}
 \end{itemize}
